@@ -30,7 +30,7 @@
 		"react": "^19.2.4",
 		"react-dom": "^19.2.4",
 		"react-simple-star-rating": "^5.1.7",
-		"styled-components": "^6.3.11",
+		"styled-components": "^6.7.0",
 		"turnstone": "^2.2.0",
 		"typescript": "^5.9.3"
 	},
@@ -43,5 +43,8 @@
 		"jest-environment-jsdom": "^29.7.0",
 		"postcss": "^8.4.21",
 		"tailwindcss": "^4.2.1"
+	},
+	"overrides": {
+		"@grpc/grpc-js": "1.9.16"
 	}
 }
